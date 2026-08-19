@@ -1,0 +1,9 @@
+server:
+  port: ${PORT:8080}
+infrai:
+  base-url: ${INFRAI_BASE_URL:https://api.infrai.cc}
+  api-key: ${INFRAI_API_KEY}
+  presign-seconds: ${PRESIGN_SECONDS:600}
+  retry:
+    max-attempts: ${INFRAI_RETRY_ATTEMPTS:4}
+    initial-delay-ms: ${INFRAI_RETRY_DELAY_MS:200}
