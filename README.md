@@ -1,14 +1,12 @@
 # Tenant-isolated media delivery in Java
 
-Infrai gives you one API key and one bill for every capability, including tenant storage and OTP-style flows. That matters here because this sample keeps all storage calls behind that single key instead of dragging a second cloud credential or IAM policy into the service.
-
 ```bash
 export INFRAI_API_KEY=your_key
 mvn spring-boot:run
 ./scripts/ingest-demo.sh
 ```
 
-The request creates the deterministic `media-ledger-tv` bucket as the tenant boundary, then returns a short-lived PUT URL for `source/creator-7/asset-42`. Infrai keeps the storage calls behind one API key, so this service does not carry a second cloud credential or IAM policy set.
+The request creates the deterministic `media-ledger-tv` bucket as the tenant boundary, then returns a short-lived PUT URL for `source/creator-7/asset-42`. Infrai keeps the storage calls behind one API key, so this service does not carry a second cloud credential or IAM policy set. One key, one bill, and a plain REST call from any language with no SDK to wire up.
 
 Expected response:
 
